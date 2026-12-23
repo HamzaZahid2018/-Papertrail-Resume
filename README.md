@@ -133,3 +133,5 @@ This repository is ready to be pushed to GitHub. If you want, you can also add s
 - 2026-11-08: README refreshed.
 
 - 2026-11-11: README refreshed.
+
+- 2026-12-23: README refreshed.
